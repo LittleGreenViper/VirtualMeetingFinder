@@ -498,7 +498,7 @@ extension VMF_MeetingInspectorViewController {
      
      /* ################################################################## */
      /**
-      Returns the Recovrr app URL when it can be opened, or in a simulator screenshot build.
+      Returns the Recovrr app URL when it can be opened, or in a screenshot build for the simulator or Mac Catalyst.
       */
      private var _recovrrURL: URL? {
           guard let id = self.meeting?.id,

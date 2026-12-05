@@ -78,9 +78,11 @@ About shows the installed version and build, the app's artwork, publisher inform
 
 ## Screenshots
 
-For App Store screenshots, run **We Are Never Alone (For Screenshots)** on all three designated simulators: **Screenshot 0 (\*)**, **Screenshot 1 (\*)**, and **Screenshot 2 (\*)**. Capture a complete set for each App Store localization in the order listed below, alternating light and dark appearance between consecutive screenshots in each set.
+For iOS App Store screenshots, run **We Are Never Alone (For Screenshots)** on all three designated simulators: **Screenshot 0 (\*)**, **Screenshot 1 (\*)**, and **Screenshot 2 (\*)**. Capture a complete set for each App Store localization in the order listed below, alternating light and dark appearance between consecutive screenshots in each set.
 
 Keep finished screenshots in `/Volumes/RedT5/We Are Never Alone Screenshots/`. Keep drafts, previews, temporary captures, and screenshot build output (including DerivedData) in a separate working directory on `/Volumes/RedT5/`.
+
+For Mac captures, select **My Mac (Mac Catalyst)** with the same screenshot scheme.
 
 The Screenshots configuration displays the supported virtual-meeting app control for the meeting's connection URL, even when that app is not installed, and displays Open in Recovrr. These controls are for screenshot presentation; the simulator does not gain cameras or installed apps.
 

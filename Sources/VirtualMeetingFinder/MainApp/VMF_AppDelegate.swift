@@ -31,16 +31,16 @@ import RVS_Generic_Swift_Toolbox
  */
 @main
 class VMF_AppDelegate: UIResponder {
-     /// Screenshot presentation overrides are restricted to simulator screenshot builds.
+     /// Enables presentation overrides for simulator and Mac Catalyst screenshot builds.
      static var isScreenshot: Bool {
-          #if targetEnvironment(simulator) && VMF_SCREENSHOTS
+          #if VMF_SCREENSHOTS && (targetEnvironment(simulator) || targetEnvironment(macCatalyst))
           return true
           #else
           return false
           #endif
      }
 
-     /// Applies simulator-only SDK overrides before the app begins loading meetings.
+     /// Applies screenshot-only SDK overrides before the app begins loading meetings.
      override init() {
           super.init()
           if Self.isScreenshot {

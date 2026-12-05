@@ -56,7 +56,7 @@ local DocC build does not publish or replace that website.
 
 ### Screenshot builds
 
-Use **We Are Never Alone (For Screenshots)** only for simulator screenshots. The
+Use **We Are Never Alone (For Screenshots)** for simulator and Mac Catalyst captures. The
 Screenshots configuration exposes recognized meeting-app controls and Recovrr
 controls for presentation even when the apps are unavailable. It does not install
 those apps. The scheme disables archiving, and the build guard rejects archive
